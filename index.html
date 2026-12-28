@@ -135,6 +135,24 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius
 .gf .ev span{display:block;font-size:clamp(14px,1.1vw,19px);color:var(--muted);line-height:1.35;margin:4px 0 8px}
 .gf .ev a{font-size:clamp(14px,1.05vw,18px);font-weight:600;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--accent)}
 
+/* OWLTURN: black on its orange (off-white is for the owl's eyes only) */
+.ow{--bg:#FF5200;--ink:#000000;--muted:#2B0E00;--accent:#000000;--rule:rgba(0,0,0,.3)}
+.ow .logo{width:clamp(220px,22vw,420px)}
+.ow h2{text-wrap:balance}.ow .nb{white-space:nowrap}
+.ow p,.ow .role span{text-wrap:pretty}
+.ow .links a:hover,.ow .links a:focus-visible{border-bottom-width:4px;padding-bottom:1px}
+.ow .mosaic{display:grid;grid-template-columns:510fr 324fr;gap:clamp(8px,.8vw,14px)}
+.ow .mosaic div{display:flex;flex-direction:column;gap:inherit}
+.ow .mosaic img{width:100%;height:auto;border-radius:clamp(10px,1vw,16px);display:block}
+.ow .note{font-size:clamp(15px,1.2vw,20px);color:var(--ink);max-width:none;margin-top:clamp(14px,1.3vw,20px)}
+@media(max-width:599px){.ow .mosaic{grid-template-columns:1fr 1fr}.ow .mosaic div{display:contents}
+.ow .mosaic div:first-child img:nth-child(-n+2){grid-column:1/-1}
+.ow .mosaic div:first-child img:nth-child(3){order:3;grid-column:1/-1}
+.ow .mosaic div:first-child img:nth-child(2){order:2}
+.ow .mosaic div:last-child img:nth-child(1){order:1;aspect-ratio:1;object-fit:cover}
+.ow .mosaic div:last-child img:nth-child(3){order:1;aspect-ratio:1;object-fit:cover;object-position:50% 30%}
+.ow .mosaic div:last-child img:nth-child(2){order:4;grid-column:1/-1}}
+
 /* galleries with labels */
 .tiles{display:grid;gap:clamp(12px,1.4vw,24px);margin-top:clamp(28px,3vw,44px)}
 .tile{position:relative;overflow:hidden;border-radius:16px}
@@ -347,11 +365,12 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius
   <div class="wrap split">
     <div>
       <h2>Corporate</h2>
-      <p class="lead">In-house work, and the production company I co-founded.</p>
+      <p class="lead">In-house work, the production company I co-founded and the studio I founded.</p>
     </div>
     <ul>
       <li><div>ADNEC Group<small>Social Media Account Executive</small></div><span>2024 to 2026</span></li>
       <li><div>Gravity Force Productions<small>Co-founder, producer, videographer and editor</small></div><span>2024 to present</span></li>
+      <li><div>OWLTURN<small>Founder, writer, director, producer and editor</small></div><span>Dec 2026 to present</span></li>
       <li><div>Global Petroleum Services and Consultancy<small>Digital Marketing Specialist</small></div><span>2022 to 2024</span></li>
     </ul>
   </div>
@@ -408,6 +427,36 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius
       <div class="tile"><img src="assets/img/bts-yas-drag.webp" alt="Camera rig at Yas Drag Racing Centre" loading="lazy"><span>Yas Drag Racing Centre</span></div>
       <div class="tile"><img src="assets/img/bts-dyno.webp" alt="Filming a dyno session in a tuning workshop" style="object-position:40% 50%" loading="lazy"><span>Filming a dyno session</span></div>
       <div class="tile"><img src="assets/img/gf-drift.webp" alt="A drift car photographed by GForce" style="object-position:60% 50%" loading="lazy"><span>Drift photography</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- OWLTURN -->
+<section class="s ow">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <img class="logo" src="assets/img/owlturn-logo-lockup-small.svg" width="5046" height="1012" alt="OWLTURN" loading="lazy">
+        <h2>A studio for AI and <span class="nb">on-ground</span> production</h2>
+        <p>I founded OWLTURN, an advertising and creative studio. It makes video ads for products and brands, short films and images. Some ideas need a real camera, some need AI, and some need both. I write, direct, produce and edit the work myself.</p>
+        <div class="role">Founder<span>Writer, director, producer and editor, Dec 2026 to present</span></div>
+        <div class="links"><a href="https://owlturnstudio.pages.dev/" target="_blank" rel="noopener">owlturnstudio.pages.dev</a><a href="https://www.instagram.com/owlturnstudio/" target="_blank" rel="noopener">instagram.com/owlturnstudio</a></div>
+      </div>
+      <div>
+        <div class="mosaic">
+          <div>
+            <img src="assets/img/owlturn-mosaic-desert-large.webp" alt="A woman standing in an open car on a desert road" loading="lazy" decoding="async">
+            <img src="assets/img/owlturn-mosaic-mechanic.webp" alt="A mechanic lying under a car in a garage" loading="lazy" decoding="async">
+            <img src="assets/img/owlturn-mosaic-fire-wide.webp" alt="A doll with burning hair, close up" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <img src="assets/img/owlturn-mosaic-headphones.webp" alt="A young man in white headphones in a market at dusk" loading="lazy" decoding="async">
+            <img src="assets/img/owlturn-mosaic-alt-eye.webp" alt="A close-up of an eye with a street inside it" loading="lazy" decoding="async">
+            <img src="assets/img/owlturn-mosaic-owl.webp" alt="A realistic owl standing in a crowded street" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="note">Stills from OWLTURN films and ads, made with AI.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -674,7 +723,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius
       <div><h3>Strategy</h3><p>Content strategy, personal branding, posting plans, account management and reporting.</p></div>
       <div><h3>Paid media</h3><p>Meta, TikTok, Snapchat and Google Ads, with monthly budgets and KPI tracking.</p></div>
       <div><h3>Production</h3><p>Concept, scripts, talent direction, filming and photography on Sony FX3, GoPro and DJI.</p></div>
-      <div><h3>Post and AI</h3><p>Premiere Pro, DaVinci Resolve, CapCut, motion graphics and HeyGen AI video.</p></div>
+      <div><h3>Post and AI</h3><p>Premiere Pro, DaVinci Resolve, CapCut, motion graphics, and AI video with Higgsfield and HeyGen.</p></div>
     </div>
     <div class="lang"><span>Languages</span>Arabic, native. English, professional.</div>
   </div>
